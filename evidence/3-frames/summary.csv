@@ -1,0 +1,43 @@
+workload,module,algorithm_or_scenario,metric,value
+Campus workload / 3 frames,cpu,FCFS,avg_wait,5.6
+Campus workload / 3 frames,cpu,FCFS,avg_turnaround,9.2
+Campus workload / 3 frames,cpu,FCFS,avg_response,5.6
+Campus workload / 3 frames,cpu,FCFS,utilization_pct,94.73684210526316
+Campus workload / 3 frames,cpu,SJF,avg_wait,4.4
+Campus workload / 3 frames,cpu,SJF,avg_turnaround,8.0
+Campus workload / 3 frames,cpu,SJF,avg_response,4.4
+Campus workload / 3 frames,cpu,SJF,utilization_pct,94.73684210526316
+Campus workload / 3 frames,cpu,RR,avg_wait,4.0
+Campus workload / 3 frames,cpu,RR,avg_turnaround,7.6
+Campus workload / 3 frames,cpu,RR,avg_response,1.6
+Campus workload / 3 frames,cpu,RR,utilization_pct,94.73684210526316
+Campus workload / 3 frames,memory,FIFO,references,12
+Campus workload / 3 frames,memory,FIFO,hits,3
+Campus workload / 3 frames,memory,FIFO,faults,9
+Campus workload / 3 frames,memory,FIFO,fault_pct,75.0
+Campus workload / 3 frames,memory,LRU,references,12
+Campus workload / 3 frames,memory,LRU,hits,2
+Campus workload / 3 frames,memory,LRU,faults,10
+Campus workload / 3 frames,memory,LRU,fault_pct,83.33333333333333
+Campus workload / 3 frames,memory,OPT,references,12
+Campus workload / 3 frames,memory,OPT,hits,5
+Campus workload / 3 frames,memory,OPT,faults,7
+Campus workload / 3 frames,memory,OPT,fault_pct,58.333333333333336
+Campus workload / 3 frames,deadlock,Safe state,banker_safe,True
+Campus workload / 3 frames,deadlock,Safe state,deadlocked_count,0
+Campus workload / 3 frames,deadlock,Safe state,deadlocked_processes,None
+Campus workload / 3 frames,deadlock,Unsafe with progress,banker_safe,False
+Campus workload / 3 frames,deadlock,Unsafe with progress,deadlocked_count,0
+Campus workload / 3 frames,deadlock,Unsafe with progress,deadlocked_processes,None
+Campus workload / 3 frames,deadlock,Deadlocked holders,banker_safe,False
+Campus workload / 3 frames,deadlock,Deadlocked holders,deadlocked_count,2
+Campus workload / 3 frames,deadlock,Deadlocked holders,deadlocked_processes,"P1, P2"
+Campus workload / 3 frames,disk,FCFS,requests,8
+Campus workload / 3 frames,disk,FCFS,movement,718
+Campus workload / 3 frames,disk,FCFS,avg_movement,89.75
+Campus workload / 3 frames,disk,SSTF,requests,8
+Campus workload / 3 frames,disk,SSTF,movement,190
+Campus workload / 3 frames,disk,SSTF,avg_movement,23.75
+Campus workload / 3 frames,disk,LOOK,requests,8
+Campus workload / 3 frames,disk,LOOK,movement,238
+Campus workload / 3 frames,disk,LOOK,avg_movement,29.75

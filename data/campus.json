@@ -1,0 +1,38 @@
+{
+  "name": "Campus workload / 3 frames",
+  "cpu": {
+    "quantum": 2,
+    "processes": [
+      {"id": "P1", "arrival": 0, "burst": 8},
+      {"id": "P2", "arrival": 1, "burst": 4},
+      {"id": "P3", "arrival": 2, "burst": 2},
+      {"id": "P4", "arrival": 3, "burst": 1},
+      {"id": "P5", "arrival": 16, "burst": 3}
+    ]
+  },
+  "memory": {"frames": 3, "references": [1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5]},
+  "deadlock": [
+    {
+      "name": "Safe state",
+      "processes": ["P1", "P2", "P3"], "resources": ["A", "B"], "available": [1, 0],
+      "allocation": [[1, 0], [0, 1], [1, 1]],
+      "maximum": [[2, 1], [1, 1], [2, 2]], "request": [[1, 0], [0, 0], [0, 1]]
+    },
+    {
+      "name": "Unsafe with progress",
+      "processes": ["P1", "P2", "P3"], "resources": ["A", "B"], "available": [0, 0],
+      "allocation": [[1, 0], [0, 1], [0, 0]],
+      "maximum": [[1, 1], [1, 1], [1, 1]], "request": [[0, 0], [1, 0], [0, 1]]
+    },
+    {
+      "name": "Deadlocked holders",
+      "processes": ["P1", "P2", "P3"], "resources": ["A", "B"], "available": [0, 0],
+      "allocation": [[1, 0], [0, 1], [0, 0]],
+      "maximum": [[1, 1], [1, 1], [1, 1]], "request": [[0, 1], [1, 0], [0, 1]]
+    }
+  ],
+  "disk": {
+    "cylinders": 200, "head": 50, "direction": "up",
+    "requests": [142, 34, 115, 12, 150, 57, 90, 20]
+  }
+}

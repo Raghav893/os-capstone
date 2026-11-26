@@ -1,0 +1,39 @@
+$ bash run.sh demo --workload data/campus_4_frames.json --output tmp/evidence-runs/4-frames
+
+CPU scheduling
+5 processes | RR quantum 2 | time in ticks
+
+Policy  Avg wait  Avg turnaround  Avg response  Utilization %
+------  --------  --------------  ------------  -------------
+FCFS    5.60      9.20            5.60          94.74
+SJF     4.40      8.00            4.40          94.74
+RR      4.00      7.60            1.60          94.74
+
+Page replacement
+4 frames | 12 references
+
+Policy  References  Hits  Faults  Fault %
+------  ----------  ----  ------  -------
+FIFO    12          2     10      83.33
+LRU     12          4     8       66.67
+OPT     12          6     6       50.00
+
+Deadlock analysis
+3 snapshots | maximum claims and current requests
+
+Snapshot              Banker safe  Deadlock count  Deadlocked
+--------------------  -----------  --------------  ----------
+Safe state            Yes          0               None
+Unsafe with progress  No           0               None
+Deadlocked holders    No           2               P1, P2
+
+Disk scheduling
+Head 50 | LOOK up | movement in cylinders
+
+Policy  Requests  Total movement  Avg movement
+------  --------  --------------  ------------
+FCFS    8         718             89.75
+SSTF    8         190             23.75
+LOOK    8         238             29.75
+
+Reports saved in tmp\evidence-runs\4-frames\run-3ef7bda6cd67

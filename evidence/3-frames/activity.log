@@ -1,0 +1,3 @@
+2026-11-26 20:14:19,183 INFO loaded workload='Campus workload / 3 frames' path=data\campus.json
+2026-11-26 20:14:19,184 INFO workload='Campus workload / 3 frames' modules=cpu,memory,deadlock,disk
+2026-11-26 20:14:19,190 INFO exported directory=tmp\evidence-runs\3-frames\run-9a445e0265d6

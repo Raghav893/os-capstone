@@ -1,0 +1,33 @@
+$ bash run.sh test
+
+test_batch_publishes_consistent_reports_and_log (test_integration.CliTests.test_batch_publishes_consistent_reports_and_log) ... ok
+test_invalid_json_fails_cleanly_without_a_report (test_integration.CliTests.test_invalid_json_fails_cleanly_without_a_report) ... ok
+test_menu_recovers_and_loads_alternate_workload (test_integration.CliTests.test_menu_recovers_and_loads_alternate_workload) ... ok
+test_module_filter_and_repeated_exports (test_integration.CliTests.test_module_filter_and_repeated_exports) ... ok
+test_duplicate_process_id (test_integration.ValidationTests.test_duplicate_process_id) ... ok
+test_empty_reference_string (test_integration.ValidationTests.test_empty_reference_string) ... ok
+test_excessive_round_robin_trace (test_integration.ValidationTests.test_excessive_round_robin_trace) ... ok
+test_out_of_range_cylinder (test_integration.ValidationTests.test_out_of_range_cylinder) ... ok
+test_ragged_deadlock_matrix (test_integration.ValidationTests.test_ragged_deadlock_matrix) ... ok
+test_request_exceeds_remaining_claim (test_integration.ValidationTests.test_request_exceeds_remaining_claim) ... ok
+test_zero_frames_and_boolean_integer (test_integration.ValidationTests.test_zero_frames_and_boolean_integer) ... ok
+test_zero_quantum (test_integration.ValidationTests.test_zero_quantum) ... ok
+test_detection_reports_holders_and_excludes_zero_allocation (test_simulation.DeadlockTests.test_detection_reports_holders_and_excludes_zero_allocation) ... ok
+test_safe_snapshot_has_replayable_sequence (test_simulation.DeadlockTests.test_safe_snapshot_has_replayable_sequence) ... ok
+test_unsafe_snapshot_can_make_progress_with_current_requests (test_simulation.DeadlockTests.test_unsafe_snapshot_can_make_progress_with_current_requests) ... ok
+test_hits_change_lru_but_keep_fifo_load_order (test_simulation.MemoryTests.test_hits_change_lru_but_keep_fifo_load_order) ... ok
+test_one_frame_repeated_page_and_page_zero (test_simulation.MemoryTests.test_one_frame_repeated_page_and_page_zero) ... ok
+test_sample_faults_and_frame_capacity_experiment (test_simulation.MemoryTests.test_sample_faults_and_frame_capacity_experiment) ... ok
+test_round_robin_arrival_at_slice_boundary (test_simulation.SchedulingTests.test_round_robin_arrival_at_slice_boundary) ... ok
+test_sample_metrics (test_simulation.SchedulingTests.test_sample_metrics) ... ok
+test_single_job_and_initial_idle (test_simulation.SchedulingTests.test_single_job_and_initial_idle) ... ok
+test_sjf_tie_preserves_queue_order (test_simulation.SchedulingTests.test_sjf_tie_preserves_queue_order) ... ok
+test_look_down_services_duplicates_and_current_head (test_simulation.StorageTests.test_look_down_services_duplicates_and_current_head) ... ok
+test_sample_distances (test_simulation.StorageTests.test_sample_distances) ... ok
+test_single_request_at_head_has_zero_movement (test_simulation.StorageTests.test_single_request_at_head_has_zero_movement) ... ok
+test_sstf_equal_distance_preserves_request_order (test_simulation.StorageTests.test_sstf_equal_distance_preserves_request_order) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.750s
+
+OK
